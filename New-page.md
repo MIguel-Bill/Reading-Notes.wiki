@@ -1,0 +1,5 @@
+The topic of hacker in the module I’m studying means something that was to secure good isn’t working in the computer world.
+## Things I want to know more about, and anytime a question arises in my mind, or something catches my curiosity. Is the thought of our security gently being thrown under the bus to say hacking isn’t a worry. Not sure.
+
+ I used to type about general thoughts now is about a hold purpose. Hardware hack different than a software hack with. Is one is but the gadget aspect of the computer details themselves and a software is being in an unauthorized access or controlling a network for illicit purposes.  Maybe meaning bad purposed. Two ways for spies to alter a computer’s hardware are with altering computer equipment or through stations’ network. The hack worked because the part being sneaked in was unsuspected. Investigators able to trace the chips back to the source with “hardware manipulation creates a real-world trail. Components leave a wake of shipping manifests and invoices. Boards have serial numbers that trace to specific factories. To track the corrupted chips to their source”- Bloomberg.com
+
