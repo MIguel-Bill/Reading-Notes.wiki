@@ -6,3 +6,6 @@ What is the Ubuntu GNOME Shell?
 The Ubuntu GNOME Shell is a graphical display belonging to GNOME desktop environment.
 How do I install software from the command line?
 I install software from the command line using apt-get.
+
+## Things I want to know more about
+I would love to learn how to use a apt-get.
