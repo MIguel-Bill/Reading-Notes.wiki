@@ -1,0 +1,3 @@
+Having methods on how to not just chop down the job but to have a solid outcome is beneficial and important. If one has no plan on how to remain in paths that get the job done one would eventually get frustrated. If processes similar get done in a habit way one will eventually find this processes normal and could add more details or based on experience start in certain places. I think like stated in the video on if one finds problems being the most simple stuff then the most simple strategies are most useful.
+
+## Things I want to know more about is how to find like the difficult issues  being simple solutions the harsh aspects of computing then equally simple.
